@@ -1,28 +1,51 @@
-# Licensed GIS and parcel-level source/derived data
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ArcGIS / geospatial data and generated outputs
 *.gdb/
+*.geodatabase/
 *.gpkg
 *.shp
 *.shx
 *.dbf
+*.sbn
+*.sbx
 *.prj
-*.geojson
+*.cpg
 *.kml
-*.sqlite
-*.sql
-*.csv
-*.zip
+*.kmz
+*.lyrx
 *.aprx
 *.aprx.lock
-*.lock
-# Outputs and local settings
-reports/
-outputs/
-data/
+
+# Generated reports / logs
+*.csv
+*.log
+*.json
+
+# Keep portable example configurations
+!config/*.example.json
+
+# Local environment / secrets
 .env
-*.local.json
-config/local/
-# Python and notebook artifacts
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.DS_Store
+.env.*
+*.key
+*.pem
+
+# Local scratch/output folders
+output/
+outputs/
+reports/
+qa_reports/
+scratch/
+temp/
