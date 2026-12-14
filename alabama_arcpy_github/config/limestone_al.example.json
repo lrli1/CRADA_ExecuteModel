@@ -1,0 +1,10 @@
+{
+  "state": "Alabama",
+  "state_abbr": "AL",
+  "county": "Limestone",
+  "county_folder": "Limestone_AL",
+  "source_prefix": "al_limestone",
+  "layer_name": "main.al_limestone",
+  "required_fields": ["ll_uuid", "parcelnumb", "owner", "mailadd", "gisacre", "zoning", "last_ownership_transfer_date"],
+  "field_mapping": {"ll_uuid": "Source_Record_ID", "parcelnumb": "Parcel_Number", "owner": "Owner_Name_Raw", "mailadd": "Mailing_Address", "gisacre": "Parcel_Area_Acres", "zoning": "Zoning_Raw", "last_ownership_transfer_date": "Acquisition_Date_Raw"}
+}
